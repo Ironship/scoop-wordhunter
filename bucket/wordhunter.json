@@ -1,12 +1,12 @@
 {
-    "version": "1.2.4",
+    "version": "1.2.6",
     "description": "Local-first reader, vocabulary trainer, and language-learning workspace",
     "homepage": "https://ironship.github.io/WordHunter-site/",
     "license": "AGPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Ironship/WordHunter/releases/download/WordHunter1.2.4/Word.Hunter.portable.zip",
-            "hash": "9909c0b5833b94aead28747befb660d03a6f955b4897739b097bb1aeae1a4b4e"
+            "url": "https://github.com/Ironship/WordHunter/releases/download/WordHunter1.2.6/Word.Hunter.portable.zip",
+            "hash": "d37bae4aa3c9d4b24fc141cf64e6625269e7500acf1852382e2ace2a2ac59ffb"
         }
     },
     "shortcuts": [
